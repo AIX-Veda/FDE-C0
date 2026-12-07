@@ -1,0 +1,6 @@
+id,subject,status,priority,created_at
+101,Refund not received,open,urgent,2026-12-01T10:15:00
+102,Wrong item delivered,open,normal,2026-12-02T09:00:00
+103,Cannot log in,closed,normal,2026-11-28T14:30:00
+104,Payment failed twice,open,urgent,2026-12-03T18:45:00
+105,Change delivery address,open,low,2026-12-04T11:20:00

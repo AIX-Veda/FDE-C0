@@ -1,0 +1,9 @@
+[project]
+name = "aixveda-week1-saturday-python"
+version = "1.0.0"
+description = "AIxVeda FDE program · Week 1 Saturday: Python Foundations code pack"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+]
